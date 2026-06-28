@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Administrador</title>
+
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+<h1>Administración de Partidos</h1>
+<form action="guardar_partido.php" method="post">
+    <label for="eq1">Equipo 1</label>
+    <br>
+    <input type="text" name="eq1">
+    <br><br>
+    <label for="eq2">Equipo 2</label>
+    <br>
+    <input type="text" name="eq2">
+    <br><br>
+    <label for="cuota">Cuota</label>
+    <br>
+    <input type="number" name="cuota">
+    <br><br>
+    <button type="submit">Guardar Partido</button>
+    </form>
+<hr>
+<h2>Partidos Registrados</h2>
+<ul>
+    <li>América vs Chivas</li>
+    <li>Toluca vs Pumas</li>
+</ul>
+<a href="Menu_p.html">
+    <button>Regresar</button>
+</a>
+</body>
+</html>

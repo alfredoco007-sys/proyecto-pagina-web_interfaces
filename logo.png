@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Realizar Apuesta</title>
+
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+    <h1>REALIZAR APUESTA</h1>
+    <h2>America vs Chivas</h2>
+<form action="confirmar_apuesta.php" method="post">
+    <label for="monto_ap">Monto a apostar</label>
+    <br>
+    <input type="number" name="monto_apuesta">
+    <br><br>
+    <label for="select_gd">Seleccionar ganador</label>
+    <br>
+    <select>
+        <option>Real madrid</option>
+        <option>barcelona</option>
+        <option>empate</option>
+    </select>
+    <br><br>
+        <button type="submit">confirmar apuesta</button>
+        <a href="eventos_d.html">
+        <button type="botton">Cancelar</button>
+        </a>
+</form>
+</body>
+</html>
